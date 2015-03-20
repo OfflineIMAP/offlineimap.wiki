@@ -11,7 +11,7 @@ Take last bug fixes that have a chance to get into it.
 * Freeze the code, only take bug fixes and trivial patches.
 * Goals:
   * rename the UIs.
-  * Move from ConfigParser to configparser.
+  * Move from ConfigParser to configparser. https://docs.python.org/3/library/configparser.html
   * get Py3 compatibility.
   * deep refactoring to make code clearer, improvements and debugging
   easier.
