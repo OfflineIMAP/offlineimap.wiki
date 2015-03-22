@@ -10,7 +10,7 @@ Take last bug fixes that have a chance to get into it.
 
 * Freeze the code, only take bug fixes and trivial patches.
 * Goals:
-  * rename the UIs, **deprecate the old names**.
+  * rename the UIs, **deprecate the old names**. _(canceled)_
   * Move from ConfigParser to configparser. https://docs.python.org/3/library/configparser.html
   * get Py3 compatibility.
   * deep refactoring to make code clearer, improvements and debugging
