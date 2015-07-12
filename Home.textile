@@ -17,4 +17,4 @@ updates from the official wiki (git pull).
 3. Add a reference to your fork: git remote add myfork git@github.com:<username>/offlineimap-wiki.git
 4. Edit, edit, edit
 5. Commit your changes.
-6. Submit a pull requet.
+6. Submit a pull request.
