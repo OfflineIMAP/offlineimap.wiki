@@ -1,3 +1,5 @@
+> Note: this content should be moved to the [official documentation](https://github.com/OfflineIMAP/offlineimap.github.io/blob/master/_doc/use_cases.md).
+
 While offlineimap does sync the standard IMAP tags (like `\\Seen`, `\\Answered` etc.), custom tags are not synced. There is however a way to specify which additional tags should be synced for your specific situation.
 
 In your `.offlineimaprc` file in the `[general]` section, add a line:
